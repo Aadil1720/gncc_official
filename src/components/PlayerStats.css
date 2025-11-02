@@ -1,0 +1,31 @@
+.swiper-container.latest-stats {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .custom-pagination {
+    position: absolute;
+    bottom: 10px; /* Adjust this value to control vertical positioning */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    gap: 10px; /* Space between bullets */
+    z-index: 10;
+  }
+  
+  .custom-pagination .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background-color: #007bff;
+    opacity: 1;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
+  .custom-pagination .swiper-pagination-bullet-active {
+    background-color: #0056b3;
+  }
+  

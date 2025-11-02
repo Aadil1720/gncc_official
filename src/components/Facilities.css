@@ -1,0 +1,105 @@
+/* Facilities Page Styling */
+
+.facilities-section {
+    padding: 6rem 10%;
+    background: var(--white);
+    text-align: center;
+    margin-top: -80px;
+}
+
+/* Heading Section */
+.facilities-section .heading {
+    color: var(--secondary-color);
+    margin-bottom: 2rem;
+}
+
+.facilities-description {
+    font-size: 1.8rem;
+    color: var(--grey);
+    font-weight: 400;
+    margin-bottom: 3rem;
+    text-align: center;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Facilities Grid Layout */
+.facilities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Adaptive grid */
+    gap: 2rem;
+    justify-content: center;
+    align-items: stretch;
+    padding: 0 5%;
+}
+
+/* Facility Card Styling */
+.facility-card {
+    background: var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    min-height: 200px; /* Ensure equal height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.facility-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Facility Icon */
+.icon {
+    font-size: 3.8rem;
+    margin-bottom: 1rem;
+    color: var(--accent-color);
+}
+
+/* Facility Title */
+.facility-title {
+    font-size: 1.9rem;
+    color: var(--white);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* Facility Description */
+.facility-description {
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* Description about GNCC */
+.facilities-section::before {
+    content: "Greater Noida Cricket Club (GNCC) is dedicated to nurturing young cricket talent and providing top-class training facilities. Our club is equipped with professional coaching, modern training equipment, and well-maintained pitches to ensure players develop their skills in the best environment. We focus on discipline, teamwork, and excellence in cricket, making GNCC a premier choice for aspiring cricketers.";
+    display: block;
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--grey);
+    margin-bottom: 3rem;
+    text-align: center;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 5%;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .facilities-grid {
+        grid-template-columns: repeat(2, minmax(250px, 1fr)); /* 2 columns on tablets */
+    }
+}
+
+@media (max-width: 768px) {
+    .facilities-grid {
+        grid-template-columns: repeat(1, minmax(250px, 1fr)); /* 1 column on mobile */
+    }
+}

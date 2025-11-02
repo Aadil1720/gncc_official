@@ -1,0 +1,75 @@
+.coaching-page {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--white);
+  }
+  
+  .hero-section {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 2rem;
+  }
+  
+  .coaching-content {
+    padding: 2rem;
+    background-color: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    text-align: center;
+    margin: 2rem 0;
+  }
+  
+  .coaching-content h2 {
+    font-family: 'Oswald', sans-serif;
+    color: var(--main-color);
+    margin-bottom: 1.5rem;
+  }
+  
+  .coaching-content p {
+    color: var(--grey);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+  }
+  
+  .coaching-content ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .coaching-content ul li {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 0.75rem 1rem;
+    margin: 0.5rem 0;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+  }
+  
+  /* Custom styles for each filter */
+  .regular-coaching {
+    background-image: url('https://via.placeholder.com/1200x400');
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+  }
+  
+  .personal-coaching {
+    background-image: url('https://via.placeholder.com/1200x400');
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+  }
+  
+  .subscription-coaching {
+    background-image: url('https://via.placeholder.com/1200x400');
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+  }
+  
+  .facilities-coaching {
+    background-image: url('https://via.placeholder.com/1200x400');
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+  }

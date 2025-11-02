@@ -1,0 +1,509 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+:root {
+  --main-color: #c40e00;
+  --secondary-color: #00308F;
+  --accent-color: #90EE90;
+  --white: #ffffff;
+  --black: #333333;
+  --grey: #666666;
+  --light-grey: #f8f9fa;
+  --border-radius: 20px;
+  --box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+}
+
+/* Main Coach Section */
+.coach-section {
+  padding: 6rem 5%;
+  background: linear-gradient(135deg, var(--light-grey) 0%, #f0f4f8 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+  max-width: 800px;
+}
+
+.section-title {
+  font-size: 4rem;
+  font-weight: 800;
+  font-family: 'Oswald', sans-serif;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--main-color), var(--accent-color));
+  border-radius: 2px;
+}
+
+.section-subtitle {
+  font-size: 1.6rem;
+  color: var(--grey);
+  font-weight: 400;
+  margin-top: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Coach Container */
+.coach-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.coach-card {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 0;
+  background: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  overflow: hidden;
+  transition: var(--transition);
+  border: 1px solid rgba(0, 48, 143, 0.1);
+  min-height: 650px;
+}
+
+.coach-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.15);
+}
+
+/* Left Section - Image & Quick Info */
+.coach-image-section {
+  background: linear-gradient(135deg, var(--secondary-color), #002080);
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.coach-image-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--accent-color), var(--main-color));
+}
+
+.image-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  width: 100%;
+
+}
+
+.image-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.coach-image {
+ width: 300px !important;
+  height: 300px !important;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 8px solid var(--white);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  transition: var(--transition);
+}
+
+.image-wrapper:hover .coach-image {
+  transform: scale(1.08);
+  border-color: var(--accent-color);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+.image-overlay {
+  position: absolute;
+  top: -10rem;
+  right: 7.5rem;
+  width: 15rem;
+  z-index: 2;
+}
+
+.coach-badge {
+  background: linear-gradient(135deg, var(--main-color), #a00c00);
+  color: var(--white);
+  padding: 1rem 2rem;
+  border-radius: 30px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  box-shadow: 0 8px 25px rgba(196, 14, 0, 0.4);
+  border: 2px solid var(--white);
+}
+
+.coach-quick-info {
+  text-align: center;
+  color: var(--white);
+  width: 100%;
+}
+
+.coach-name {
+  font-size: 2.8rem;
+  font-weight: 800;
+  font-family: 'Oswald', sans-serif;
+  margin-bottom: 0.8rem;
+  color: var(--accent-color);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  line-height: 1.2;
+}
+
+.coach-title {
+  font-size: 1.6rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 2rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.coach-credentials {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.credential {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 1.2rem 2rem;
+  border-radius: 30px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: var(--transition);
+  width: 100%;
+  text-align: center;
+}
+
+.credential:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Right Section - Bio & Details */
+.coach-bio-section {
+  padding: 3.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bio-header {
+  margin-bottom: 2.5rem;
+}
+
+.bio-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  font-family: 'Oswald', sans-serif;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.accent-line {
+  width: 80px;
+  height: 5px;
+  background: linear-gradient(90deg, var(--main-color), var(--accent-color));
+  border-radius: 3px;
+}
+
+.coach-bio {
+  flex-grow: 1;
+}
+
+.bio-paragraph {
+  font-size: 1.5rem;
+  letter-spacing: 0.9px;
+  line-height: 1.8;
+  color: var(--grey);
+  margin-bottom: 2.5rem;
+  text-align: justify;
+}
+
+/* Achievements Grid */
+.achievements-grid {
+  display: grid;
+  gap: 1.8rem;
+  margin: 3rem 0;
+}
+.achievement-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, #00308F, #002080);
+  border-radius: 15px;
+  border-left: 5px solid var(--accent-color); /* Changed to green for better contrast */
+  transition: var(--transition);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  border: 1px solid #001a66;
+  letter-spacing: 0.75px;
+  position: relative;
+  overflow: hidden;
+}
+
+.achievement-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(144, 238, 144, 0.1), transparent);
+  transition: var(--transition);
+}
+
+.achievement-item:hover {
+  transform: translateX(8px) translateY(-3px);
+  background: linear-gradient(135deg, #002080, #001a66);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  border-left: 5px solid var(--main-color); /* Changes to red on hover */
+}
+
+.achievement-item:hover::before {
+  left: 100%;
+}
+
+.achievement-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--main-color), #a00c00);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 1.8rem;
+  flex-shrink: 0;
+  transition: var(--transition);
+  position: relative;
+  z-index: 2;
+}
+
+.achievement-item:hover .achievement-icon {
+  transform: scale(1.15) rotate(5deg);
+  background: linear-gradient(135deg, var(--accent-color), #7ac47a);
+  color: var(--secondary-color);
+}
+
+.achievement-text {
+  position: relative;
+  z-index: 2;
+  transition: var(--transition);
+}
+
+.achievement-text h4 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  margin-bottom: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: var(--transition);
+}
+
+.achievement-item:hover .achievement-text h4 {
+  font-size: 1.45rem;
+  color: var(--white);
+  text-shadow: 0 2px 10px rgba(144, 238, 144, 0.3);
+}
+
+.achievement-text p {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.achievement-item:hover .achievement-text p {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 600;
+}
+
+/* Coach Stats */
+.coach-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin: 3rem 0;
+  padding: 2.5rem;
+  background: linear-gradient(135deg, var(--secondary-color), #002080);
+  border-radius: 18px;
+  color: var(--white);
+}
+
+.stat-item {
+  text-align: center;
+  padding: 1rem;
+}
+
+.stat-number {
+  font-size: 3rem;
+  font-weight: 800;
+  font-family: 'Oswald', sans-serif;
+  color: var(--accent-color);
+  margin-bottom: 0.8rem;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  opacity: 0.95;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .coach-card {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  
+  .coach-image-section {
+    padding: 3rem 2rem;
+  }
+  
+  .coach-bio-section {
+    padding: 3rem;
+  }
+  
+  .coach-image {
+    width: 280px;
+    height: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .coach-section {
+    padding: 4rem 3%;
+  }
+  
+  .section-title {
+    font-size: 3.2rem;
+  }
+  
+  .section-subtitle {
+    font-size: 1.4rem;
+  }
+  
+  .coach-image {
+    width: 250px;
+    height: 250px;
+  }
+  
+  .coach-name {
+    font-size: 2.4rem;
+  }
+  
+  .coach-title {
+    font-size: 1.4rem;
+  }
+  
+  .coach-stats {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .achievement-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .bio-paragraph {
+    font-size: 1.3rem;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .coach-section {
+    padding: 3rem 2%;
+  }
+  
+  .section-title {
+    font-size: 2.6rem;
+  }
+  
+  .section-subtitle {
+    font-size: 1.3rem;
+  }
+  
+  .coach-image-section,
+  .coach-bio-section {
+    padding: 2rem 1.5rem;
+  }
+  
+  .coach-image {
+    width: 220px;
+    height: 220px;
+  }
+  
+  .coach-name {
+    font-size: 2.2rem;
+  }
+  
+  .coach-badge {
+    font-size: 1.1rem;
+    padding: 0.8rem 1.5rem;
+  }
+  
+  .credential {
+    font-size: 1.2rem;
+    padding: 1rem 1.5rem;
+  }
+  
+  .bio-title {
+    font-size: 2rem;
+  }
+  
+  .stat-number {
+    font-size: 2.5rem;
+  }
+  
+  .stat-label {
+    font-size: 1.1rem;
+  }
+}

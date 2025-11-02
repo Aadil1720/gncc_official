@@ -1,0 +1,23 @@
+.sponsors {
+    max-width: 30%; /* Adjust this value as needed (e.g., 70%, 60%) */
+    margin: 0 auto; /* Center the section horizontally */
+    padding: 1rem; /* Optional: Add some padding for spacing */
+}
+
+.sponsors .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 1rem;
+    text-align: center;
+}
+
+.sponsor-item {
+    padding: 2rem;
+    text-align: center;
+}
+
+.sponsors img {
+    max-width: 80%;
+    height: auto;
+    object-fit: cover;
+}

@@ -1,0 +1,86 @@
+/* Services Section */
+.services {
+    background: linear-gradient(rgba(0, 0, 49, 0.7), rgba(0, 0, 49, 0.8)), 
+                url("/assets/images/Background/Upcoming.jpg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+    padding: 70px 20px;
+    color: white;
+}
+
+
+
+/* Services Container */
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Glassmorphism Card */
+.service-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 15px;
+    width: 300px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Card Hover Effect */
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(118, 181, 29, 0.4); /* Green Shadow */
+}
+
+/* Inner Glass Effect */
+.card-glass {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Icons */
+.icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+    color: #76b51d; /* Green Icons */
+}
+
+/* Card Text */
+h3 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* See More Button */
+.see-more {
+    background: #76b51d;
+    color: black;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button Hover Effect */
+.see-more:hover {
+    background: #689a1a;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(118, 181, 29, 0.5); /* Green Glow */
+}

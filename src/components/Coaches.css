@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+:root {
+  --main-color: #c40e00;
+  --secondary-color: #000031;
+  --accent-color: #76b51d;
+}
+
+.coaches-home {
+    text-align: center;
+    padding: 10px 70px;
+    padding-bottom: 30px;
+    
+  }
+  
+
+  
+
+.coaches-slider-container {
+  position: relative;
+  padding-bottom: 50px; /* Space for pagination */
+}
+
+.coach-card {
+  background: var(--secondary-color);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+.coach-card:hover {
+  transform: translateY(-10px);
+}
+
+.coach-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.coach-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
+}
+
+.coach-card h4 {
+  font-size: 16px;
+  color: var(--accent-color);
+  margin: 5px 0;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+}
+
+.coach-card p {
+  font-size: 14px;
+  color: #fff;
+  font-weight: 300;
+  margin-bottom: 10px;
+}
+
+.read-more-btn {
+  display: inline-block;
+  background: var(--accent-color);
+  color: var(--secondary-color);
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+  font-family: "Poppins", sans-serif;
+}
+
+.read-more-btn:hover {
+    background:var(--main-color);
+    color: #fff;
+}
+
+.view-all {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.view-all-btn {
+  background: var(--accent-color);
+  color: var(--secondary-color);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+  font-family: "Poppins", sans-serif;
+}
+
+.view-all-btn:hover {
+  background:var(--main-color);
+  color: #fff;
+}
+
+/* Pagination Styling */
+.custom-pagination {
+  position: absolute;
+  bottom: 55px; /* Just above "View All Coaches" */
+  left: 50%;
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+
+
