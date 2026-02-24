@@ -165,7 +165,7 @@
 
 :root{
     --main-color: #c40e00;
-    --secondary-color: #000031; 
+    --secondary-color: hsl(240, 100%, 10%); 
     --accent-color: #76b51d;
     --black: #000;
     --white: #fff;
@@ -326,71 +326,200 @@ section{
 }
 
 /*----- 5- Page Title CSS -----*/
-.page-title{
-    position: relative;
-    background: -webkit-linear-gradient(rgba(0, 0, 49, 0.5), rgba(0, 0, 49, 0.7)),
-    url("../images/PageTitle/PageTitle.jpg");
-    background: linear-gradient(rgba(0, 0, 49, 0.5), rgba(0, 0, 49, 0.7)),
-    url("../images/PageTitle/PageTitle.jpg");
-    min-height: 40rem;
-    background-repeat: no-repeat;  
-    background-size: cover;
-    background-position: center;
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
-    -webkit-box-orient: vertical;
-        -webkit-box-direction: normal;
-        -ms-flex-direction: column;
-        flex-direction: column;
-    -webkit-box-pack: center;
-    -ms-flex-pack: center;
-    justify-content: center;
-    -webkit-box-align: center;
-    -ms-flex-align: center;
-    align-items: center; 
+/*----- 5- Page Title CSS -----*/
+.page-title {
+  position: relative;
+ background: -webkit-linear-gradient(rgba(0, 0, 49, 0.5), rgba(0, 0, 49, 0.7)),
+              url("../images/PageTitle/PageTitle.jpg");
+  background: linear-gradient(rgba(0, 0, 49, 0.5), rgba(0, 0, 49, 0.7)),
+              url("../images/PageTitle/PageTitle.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  margin-top: 0rem; /* Adjust based on your header height */
 }
 
-.page-title .title h2{
-    color: var(--white);
-    font-size: 5rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    padding-top: 8rem;
+.page-title-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin: auto;
+  padding: 60px;
+  padding-left: 40%;
 }
 
-.page-title .link{
-    padding: 1rem 2rem;
-    padding-right: 5rem;
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
-    -webkit-box-align: center;
-    -ms-flex-align: center;
-    align-items: center;
-    gap: 1rem;
-    background-color: rgba(118, 181, 29, 0.8);
-    -webkit-clip-path: polygon(0 0, 83% 0, 100% 100%, 0% 100%);
-        clip-path: polygon(0 0, 83% 0, 100% 100%, 0% 100%);
-    border-top-left-radius: 3rem;
-    border-bottom-left-radius: 3rem;
-    margin-top: 1rem;
+.page-title-content .container {
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-.page-title .link a,
-.page-title .link span {
+.page-title-main {
+  color: var(--white);
+  font-size: 4.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.page-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.breadcrumb-home {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--white);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  padding: 0.8rem 1.5rem;
+  background-color: var(--main-color);
+  border-radius: 0.5rem;
+  clip-path: polygon(0 0, 85% 0, 100% 100%, 0% 100%);
+}
+
+.breadcrumb-home:hover {
+  color: var(--white);
+  background-color: var(--accent-color);
+  transform: translateY(-2px);
+  box-shadow: var(--box-shadow);
+}
+
+.breadcrumb-home i {
+  font-size: 1.6rem;
+}
+
+.breadcrumb-divider {
+  font-size: 1.4rem;
+  color: var(--main-color);
+  font-weight: bold;
+}
+
+.page-breadcrumb a,
+.page-breadcrumb span {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--white);
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  padding: 0.5rem 1rem;
+}
+
+.page-breadcrumb a:hover {
+  color: var(--main-color);
+}
+
+.page-breadcrumb i.fa-chevron-right {
+  font-size: 1.4rem;
+  color: var(--main-color);
+  margin: 0 0.5rem;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .page-title {
+    min-height: 220px;
+    margin-top: 6.5rem;
+  }
+  
+  .page-title-main {
+    font-size: 3.5rem;
+  }
+  
+  .page-title-content {
+    padding: 50px 5%;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    min-height: 200px;
+    margin-top: 6rem;
+  }
+  
+  .page-title-content {
+    padding: 40px 5%;
+  }
+  
+  .page-title-main {
+    font-size: 2.8rem;
+    letter-spacing: 1px;
+  }
+  
+  .breadcrumb-home,
+  .page-breadcrumb a,
+  .page-breadcrumb span {
+    font-size: 1.6rem;
+  }
+  
+  .breadcrumb-home {
+    padding: 0.6rem 1.2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .page-title {
+    min-height: 180px;
+    margin-top: 5.5rem;
+  }
+  
+  .page-title-main {
+    font-size: 2.2rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .page-breadcrumb {
+    gap: 0.8rem;
+  }
+  
+  .breadcrumb-home,
+  .page-breadcrumb a,
+  .page-breadcrumb span {
+    font-size: 1.4rem;
+  }
+  
+  .breadcrumb-home {
+    padding: 0.5rem 1rem;
+  }
+  
+  .breadcrumb-divider,
+  .page-breadcrumb i.fa-chevron-right {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-title {
+    min-height: 160px;
+    margin-top: 5rem;
+  }
+  
+  .page-title-main {
     font-size: 2rem;
-    font-weight: 500;
-    color: var(--white);
-}
-
-.page-title .link a:hover{
-    color: var(--main-color);
-}
-
-.page-title .link i{
-    font-size: 2rem;
-    color: var(--white);
+  }
+  
+  .page-breadcrumb {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .breadcrumb-divider,
+  .page-breadcrumb i.fa-chevron-right {
+    display: none;
+  }
 }
 
 /*----- 6- Header Area CSS-----*/
@@ -1966,7 +2095,7 @@ section{
 /*----- 1- About Us -----*/
 
 /* About Us */
-.about .box-container{
+/* .about .box-container{
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
@@ -2101,7 +2230,7 @@ section{
 
 /* History */
 
-.about-us .history .box-container .content {
+/*.about-us .history .box-container .content {
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
@@ -2159,7 +2288,11 @@ section{
     color: var(--grey);
     line-height: 1.5;
     margin-bottom: 1.5rem;
-}
+} */
+
+
+/*------------------------------ About Us Page Styling ------------------------------*/
+
 
 /*----- 2- Testimonials -----*/
 .testimonial-slider{

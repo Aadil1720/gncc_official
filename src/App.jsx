@@ -162,6 +162,7 @@ import CountArea from './components/CountArea';
 import ResultArea from './components/ResultArea';
 import NotFoundPage from './components/NotFoundPage';
 import AOSInitializer from './components/AosInitializer';
+import ServiceDetails from './components/ServiceDetails';
 
 function App() {
   const location = useLocation();
@@ -210,6 +211,7 @@ function App() {
         <Route path="/faqs" element={<FaqsArea data-aos="fade-in" />} />
         <Route path="/gallery" element={<PlayersGallery data-aos="fade-in" />} />
         <Route path="/contact" element={<ContactUs data-aos="fade-in" />} />
+       {/* <Route path="/services/:serviceId" element={<ServiceDetails />} />  */}
         
         {/* Add the 404 route - this should be the last route */}
         <Route path="*" element={<NotFoundPage data-aos="fade-in" />} />

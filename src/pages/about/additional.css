@@ -1,0 +1,942 @@
+/*------------------------------ About Us Page Specific Styling ------------------------------*/
+
+.about-us-page {
+  padding: 2rem 0;
+  background-color: #f9f9f9;
+}
+
+/* Page Heading */
+.about-us-page .about-page-heading {
+  text-align: center;
+  padding: 3rem 0;
+  background: linear-gradient(135deg, var(--main-color) 0%, #1a5276 100%);
+  color: white;
+  margin-bottom: 3rem;
+}
+
+.about-us-page .about-page-heading h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.about-us-page .about-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.about-us-page .about-divider i {
+  font-size: 1.8rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.about-us-page .about-divider span {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.about-us-page .about-subtitle {
+  font-size: 1.4rem;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+/* Section Container */
+.about-us-page .about-section-container {
+  padding: 4rem 0;
+}
+
+.about-us-page .about-box-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.about-us-page .about-reverse-layout {
+  flex-direction: row-reverse;
+}
+
+/* Image Section */
+.about-us-page .about-image-section {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.about-us-page .about-main-image {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.about-us-page .about-main-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.about-us-page .about-main-image:hover img {
+  transform: scale(1.03);
+}
+
+.about-us-page .about-secondary-images {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.about-us-page .about-image-wrapper {
+  flex: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.about-us-page .about-image-wrapper img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.about-us-page .about-image-wrapper:hover img {
+  transform: scale(1.05);
+}
+
+/* Content Section */
+.about-us-page .about-content-section {
+  flex: 1 1 45%;
+}
+
+.about-us-page .about-section-header h2 {
+  font-size: 2.8rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.about-us-page .about-center-align {
+  text-align: center;
+}
+
+.about-us-page .about-accent-line {
+  height: 4px;
+  width: 80px;
+  background: var(--main-color);
+  margin-bottom: 2rem;
+}
+
+.about-us-page .about-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-us-page .about-section-subtitle {
+  font-size: 1.6rem;
+  color: var(--grey);
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  line-height: 1.6;
+}
+
+.about-us-page .about-text-content p {
+  font-size: 1.6rem;
+  line-height: 1.7;
+  color: var(--grey);
+  margin-bottom: 2rem;
+}
+
+/* Stats Highlight */
+.about-us-page .about-stats-highlight {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin: 2.5rem 0;
+  padding: 2rem;
+  background-color: rgba(41, 128, 185, 0.05);
+  border-radius: 10px;
+  border-left: 4px solid var(--main-color);
+}
+
+.about-us-page .about-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex: 1 1 200px;
+}
+
+.about-us-page .about-stat-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: var(--main-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-us-page .about-stat-icon i {
+  font-size: 2.2rem;
+  color: white;
+}
+
+.about-us-page .about-stat-content h4 {
+  font-size: 2rem;
+  color: var(--secondary-color);
+  margin-bottom: 0.3rem;
+}
+
+.about-us-page .about-stat-content p {
+  font-size: 1.4rem;
+  color: var(--grey);
+  margin: 0;
+}
+
+/* Features Grid */
+.about-us-page .about-features-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 2.5rem 0;
+}
+
+.about-us-page .about-feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.about-us-page .about-feature-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(41, 128, 185, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.about-us-page .about-feature-icon i {
+  font-size: 1.8rem;
+  color: var(--main-color);
+}
+
+.about-us-page .about-feature-content h4 {
+  font-size: 1.8rem;
+  color: var(--secondary-color);
+  margin-bottom: 0.5rem;
+}
+
+.about-us-page .about-feature-content p {
+  font-size: 1.5rem;
+  color: var(--grey);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Programs Section */
+.about-us-page .about-programs-section {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 5rem 0;
+}
+
+.about-us-page .about-programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.about-us-page .about-program-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-us-page .about-program-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.about-us-page .about-program-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  background: var(--main-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-us-page .about-program-icon i {
+  font-size: 2.5rem;
+  color: white;
+}
+
+.about-us-page .about-program-card h3 {
+  font-size: 2rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+}
+
+.about-us-page .about-program-card > p {
+  font-size: 1.5rem;
+  color: var(--grey);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.about-us-page .about-program-card ul {
+  text-align: left;
+  list-style: none;
+  padding: 0;
+}
+
+.about-us-page .about-program-card li {
+  font-size: 1.4rem;
+  padding: 0.5rem 0;
+  color: var(--grey);
+  position: relative;
+  padding-left: 2rem;
+}
+
+.about-us-page .about-program-card li:before {
+  content: "✓";
+  color: var(--main-color);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* Vision Section */
+.about-us-page .about-vision-section {
+  background-color: white;
+}
+
+/* CTA Banner */
+.about-us-page .about-cta-banner {
+  background: linear-gradient(135deg, var(--main-color) 0%, #1a5276 100%);
+  color: white;
+  padding: 5rem 2rem;
+  text-align: center;
+  margin-bottom: -2rem;
+
+}
+
+.about-us-page .about-cta-content h2 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.about-us-page .about-cta-content p {
+  font-size: 1.6rem;
+  margin-bottom: 2.5rem;
+  opacity: 0.9;
+}
+
+.about-us-page .about-cta-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.about-us-page .about-primary-btn,
+.about-us-page .about-secondary-btn {
+  padding: 1.2rem 2.5rem;
+  font-size: 1.6rem;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid white;
+  width: 30%;
+}
+
+.about-us-page .about-primary-btn {
+  background: white;
+  color: var(--main-color);
+}
+
+.about-us-page .about-secondary-btn {
+  background: transparent;
+  color: white;
+}
+
+.about-us-page .about-primary-btn:hover {
+  background: #f8f9fa;
+  transform: translateY(-2px);
+}
+
+.about-us-page .about-secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Programs Section with Brand Colors */
+.about-us-page .about-programs-section {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.about-us-page .about-programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.about-us-page .about-program-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-us-page .about-program-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(196, 14, 0, 0.15);
+  border-color: var(--main-color);
+}
+
+.about-us-page .about-program-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--main-color), var(--accent-color));
+}
+
+.about-us-page .about-program-icon {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, var(--main-color), #d32f2f);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(196, 14, 0, 0.3);
+}
+
+.about-us-page .about-program-icon i {
+  font-size: 2.8rem;
+  color: white;
+}
+
+.about-us-page .about-program-card h3 {
+  font-size: 2.2rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.about-us-page .about-program-card > p {
+  font-size: 1.5rem;
+  color: var(--grey);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.about-us-page .about-program-features {
+  text-align: left;
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+}
+
+.about-us-page .about-program-features li {
+  font-size: 1.4rem;
+  padding: 0.8rem 0;
+  color: var(--secondary-color);
+  position: relative;
+  padding-left: 3rem;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+}
+
+.about-us-page .about-program-features li:last-child {
+  border-bottom: none;
+}
+
+.about-us-page .about-program-features li i {
+  color: var(--main-color);
+  margin-right: 1rem;
+  font-size: 1.4rem;
+  width: 20px;
+}
+
+.about-us-page .about-program-footer {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 2px dashed #e0e0e0;
+}
+
+.about-us-page .about-age-badge {
+  background: linear-gradient(135deg, var(--accent-color), #8bc34a);
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(118, 181, 29, 0.3);
+}
+
+/* Facilities Section with Brand Colors */
+.about-us-page .about-facilities-section {
+  padding: 5rem 0;
+  background: white;
+}
+
+.about-us-page .about-facilities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto 4rem;
+  padding: 0 2rem;
+}
+
+.about-us-page .about-facility-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.about-us-page .about-facility-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 49, 0.15);
+  border-color: var(--secondary-color);
+}
+
+.about-us-page .about-facility-image {
+  height: 220px;
+  overflow: hidden;
+  position: relative;
+}
+
+.about-us-page .about-facility-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.about-us-page .about-facility-card:hover .about-facility-image img {
+  transform: scale(1.1);
+}
+
+.about-us-page .about-facility-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(196, 14, 0, 0.8), rgba(0, 0, 49, 0.8));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.about-us-page .about-facility-card:hover .about-facility-overlay {
+  opacity: 1;
+}
+
+.about-us-page .about-facility-overlay i {
+  font-size: 3rem;
+  color: white;
+}
+
+.about-us-page .about-facility-content {
+  padding: 2rem;
+  position: relative;
+}
+
+.about-us-page .about-facility-content h3 {
+  font-size: 1.9rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.about-us-page .about-facility-content p {
+  font-size: 1.4rem;
+  color: var(--grey);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.about-us-page .about-facility-tag {
+  background: var(--main-color);
+  color: white;
+  padding: 0.4rem 1.2rem;
+  border-radius: 20px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  position: absolute;
+  top: -12px;
+  right: 2rem;
+}
+
+/* Amenities Grid */
+.about-us-page .about-additional-facilities {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.about-us-page .about-amenities-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.about-us-page .about-amenities-header h3 {
+  font-size: 2.4rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+}
+
+.about-us-page .about-amenities-header p {
+  font-size: 1.6rem;
+  color: var(--grey);
+}
+
+.about-us-page .about-amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.about-us-page .about-amenity-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.about-us-page .about-amenity-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(118, 181, 29, 0.15);
+  border-color: var(--accent-color);
+}
+
+.about-us-page .about-amenity-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--accent-color), #8bc34a);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.about-us-page .about-amenity-icon i {
+  font-size: 1.8rem;
+  color: white;
+}
+
+.about-us-page .about-amenity-content h4 {
+  font-size: 1.7rem;
+  color: var(--secondary-color);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.about-us-page .about-amenity-content p {
+  font-size: 1.3rem;
+  color: var(--grey);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* CTA Banner with Brand Colors */
+.about-us-page .about-cta-banner {
+  background: linear-gradient(135deg, var(--secondary-color) 0%, #00005a 100%);
+  color: white;
+  padding: 5rem 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-us-page .about-cta-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="%23c40e00" opacity="0.05"><circle cx="20" cy="20" r="2"/><circle cx="80" cy="40" r="3"/><circle cx="40" cy="80" r="2"/><circle cx="70" cy="20" r="2"/><circle cx="30" cy="50" r="3"/></svg>');
+}
+
+.about-us-page .about-cta-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-us-page .about-cta-text h2 {
+  font-size: 3.2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.about-us-page .about-cta-text p {
+  font-size: 1.7rem;
+  margin-bottom: 3rem;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.about-us-page .about-cta-stats {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  margin: 3rem 0;
+  padding: 2rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.about-us-page .about-cta-stat {
+  text-align: center;
+}
+
+.about-us-page .about-cta-number {
+  display: block;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  margin-bottom: 0.5rem;
+}
+
+.about-us-page .about-cta-label {
+  font-size: 1.4rem;
+  opacity: 0.9;
+}
+
+.about-us-page .about-cta-buttons {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 3rem;
+}
+
+.about-us-page .about-primary-btn,
+.about-us-page .about-secondary-btn {
+  padding: 1.4rem 3rem;
+  font-size: 1.6rem;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid var(--accent-color);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-width: 220px;
+  justify-content: center;
+}
+
+.about-us-page .about-primary-btn {
+  background: var(--accent-color);
+  color: var(--secondary-color);
+  box-shadow: 0 6px 20px rgba(118, 181, 29, 0.4);
+}
+
+.about-us-page .about-primary-btn:hover {
+  background: #8bc34a;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(118, 181, 29, 0.6);
+}
+
+.about-us-page .about-secondary-btn {
+  background: transparent;
+  color: white;
+  border-color: white;
+}
+
+.about-us-page .about-secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-us-page .about-programs-grid,
+  .about-us-page .about-facilities-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .about-us-page .about-amenities-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .about-us-page .about-cta-stats {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .about-us-page .about-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .about-us-page .about-primary-btn,
+  .about-us-page .about-secondary-btn {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+@media (max-width: 576px) {
+  .about-us-page .about-program-card,
+  .about-us-page .about-facility-content,
+  .about-us-page .about-amenity-card {
+    padding: 1.5rem;
+  }
+  
+  .about-us-page .about-cta-text h2 {
+    font-size: 2.5rem;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .about-us-page .about-box-container {
+    flex-direction: column;
+    gap: 3rem;
+  }
+  
+  .about-us-page .about-reverse-layout {
+    flex-direction: column;
+  }
+  
+  .about-us-page .about-image-section,
+  .about-us-page .about-content-section {
+    flex: 1 1 100%;
+  }
+  
+  .about-us-page .about-page-heading h1 {
+    font-size: 3rem;
+  }
+  
+  .about-us-page .about-section-header h2 {
+    font-size: 2.5rem;
+  }
+  
+  .about-us-page .about-stats-highlight {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .about-us-page .about-programs-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .about-us-page .about-page-heading {
+    padding: 2rem 0;
+  }
+  
+  .about-us-page .about-page-heading h1 {
+    font-size: 2.5rem;
+  }
+  
+  .about-us-page .about-divider {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .about-us-page .about-section-container {
+    padding: 3rem 0;
+  }
+  
+  .about-us-page .about-secondary-images {
+    flex-direction: column;
+  }
+  
+  .about-us-page .about-cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .about-us-page .about-primary-btn,
+  .about-us-page .about-secondary-btn {
+    width: 200px;
+  }
+  
+  .about-us-page .about-stat-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .about-us-page .about-feature-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .about-us-page .about-box-container {
+    padding: 0 1.5rem;
+  }
+  
+  .about-us-page .about-section-header h2 {
+    font-size: 2.2rem;
+  }
+  
+  .about-us-page .about-programs-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .about-us-page .about-cta-content h2 {
+    font-size: 2.2rem;
+  }
+  
+  .about-us-page .about-program-card {
+    padding: 2rem;
+  }
+}

@@ -84,3 +84,126 @@ p {
     transform: scale(1.05);
     box-shadow: 0 5px 15px rgba(118, 181, 29, 0.5); /* Green Glow */
 }
+
+
+/* Addtional css */
+
+
+/* Programs Section with Brand Colors */
+.about-programs-section {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+ .about-programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+ .about-program-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+ .about-program-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(196, 14, 0, 0.15);
+  border-color: var(--main-color);
+}
+
+.about-program-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--main-color), var(--accent-color));
+}
+
+ .about-program-icon {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, var(--main-color), #d32f2f);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(196, 14, 0, 0.3);
+}
+
+ .about-program-icon i {
+  font-size: 2.8rem;
+  color: white;
+}
+
+.about-program-card h3 {
+  font-size: 2.2rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+ .about-program-card > p {
+  font-size: 1.5rem;
+  color: var(--grey);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+ .about-program-features {
+  text-align: left;
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+}
+
+.about-program-features li {
+  font-size: 1.4rem;
+  padding: 0.8rem 0;
+  color: var(--secondary-color);
+  position: relative;
+  padding-left: 3rem;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+}
+
+ .about-program-features li:last-child {
+  border-bottom: none;
+}
+
+ .about-program-features li i {
+  color: var(--main-color);
+  margin-right: 1rem;
+  font-size: 1.4rem;
+  width: 20px;
+}
+
+ .about-program-footer {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 2px dashed #e0e0e0;
+}
+
+ .about-age-badge {
+  background: linear-gradient(135deg, var(--accent-color), #8bc34a);
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(118, 181, 29, 0.3);
+}

@@ -3,7 +3,7 @@
 
 :root {
   --main-color: #c40e00;
-  --secondary-color: #00308F;
+  --secondary-color: hsl(240, 100%, 10%);
   --accent-color: #90EE90;
   --white: #ffffff;
   --black: #333333;
